@@ -6,6 +6,11 @@ import { Mail, Phone, MapPin, Clock, DoorOpen, Waves } from 'lucide-react'
 export default function Home() {
   return (
     <main className="min-h-screen bg-gradient-to-br from-slate-50 via-emerald-50 to-slate-50">
+      {/* Availability Banner */}
+      <div className="bg-emerald-700 text-white py-3 text-center font-semibold">
+        Available from mid-August
+      </div>
+
       {/* Header */}
       <header className="bg-white border-b border-emerald-100 shadow-sm">
         <div className="max-w-6xl mx-auto px-4 py-8 sm:px-6 lg:px-8">
@@ -29,7 +34,7 @@ export default function Home() {
               </div>
               <div className="flex items-center gap-3 text-slate-700">
                 <Clock className="w-5 h-5 text-emerald-600 flex-shrink-0" />
-                <span>Monday to Saturday, 8:00am – 6:00pm</span>
+                <span>Monday to Saturday, 8:00am – 6:00pm (from mid-August)</span>
               </div>
             </div>
           </div>
