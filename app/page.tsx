@@ -111,25 +111,51 @@ export default function Home() {
       </section>
 
       {/* Facilities */}
+      <section className="bg-emerald-50 border-y border-emerald-100 py-12">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl font-semibold text-slate-900 mb-8 text-center">What We Offer</h2>
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="bg-white rounded-lg p-6 border border-emerald-200 shadow-sm">
+              <h3 className="text-lg font-semibold text-emerald-900 mb-3">✓ Free Onsite Parking</h3>
+              <p className="text-slate-700">Convenient parking available for you and your clients.</p>
+            </div>
+            <div className="bg-white rounded-lg p-6 border border-emerald-200 shadow-sm">
+              <h3 className="text-lg font-semibold text-emerald-900 mb-3">✓ Bathroom & Shower Facilities</h3>
+              <p className="text-slate-700">Professional amenities to support client comfort.</p>
+            </div>
+            <div className="bg-white rounded-lg p-6 border border-emerald-200 shadow-sm">
+              <h3 className="text-lg font-semibold text-emerald-900 mb-3">✓ Calm Professional Environment</h3>
+              <p className="text-slate-700">Thoughtfully designed spaces that support both clinician and client wellbeing.</p>
+            </div>
+            <div className="bg-white rounded-lg p-6 border border-emerald-200 shadow-sm">
+              <h3 className="text-lg font-semibold text-emerald-900 mb-3">✓ Collaborative Community</h3>
+              <p className="text-slate-700">Warm, supportive practice culture with like-minded professionals.</p>
+            </div>
+            <div className="bg-white rounded-lg p-6 border border-emerald-200 shadow-sm">
+              <h3 className="text-lg font-semibold text-emerald-900 mb-3">✓ Modern Kitchen & Break Areas</h3>
+              <p className="text-slate-700">Professional facilities for clinician comfort and wellbeing between sessions.</p>
+            </div>
+            <div className="bg-white rounded-lg p-6 border border-emerald-200 shadow-sm">
+              <h3 className="text-lg font-semibold text-emerald-900 mb-3">✓ Natural Light & Greenery</h3>
+              <p className="text-slate-700">Bright, airy spaces with plants and natural elements throughout.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Kitchen Gallery */}
       <section className="max-w-6xl mx-auto px-4 py-12 sm:px-6 lg:px-8">
-        <h2 className="text-3xl font-semibold text-slate-900 mb-8 text-center">What We Offer</h2>
-        <div className="grid md:grid-cols-2 gap-6">
-          <div className="bg-emerald-50 rounded-lg p-6 border border-emerald-200">
-            <h3 className="text-lg font-semibold text-emerald-900 mb-3">✓ Free Onsite Parking</h3>
-            <p className="text-slate-700">Convenient parking available for you and your clients.</p>
-          </div>
-          <div className="bg-emerald-50 rounded-lg p-6 border border-emerald-200">
-            <h3 className="text-lg font-semibold text-emerald-900 mb-3">✓ Bathroom & Shower Facilities</h3>
-            <p className="text-slate-700">Professional amenities to support client comfort.</p>
-          </div>
-          <div className="bg-emerald-50 rounded-lg p-6 border border-emerald-200">
-            <h3 className="text-lg font-semibold text-emerald-900 mb-3">✓ Calm Professional Environment</h3>
-            <p className="text-slate-700">Thoughtfully designed spaces that support both clinician and client wellbeing.</p>
-          </div>
-          <div className="bg-emerald-50 rounded-lg p-6 border border-emerald-200">
-            <h3 className="text-lg font-semibold text-emerald-900 mb-3">✓ Collaborative Community</h3>
-            <p className="text-slate-700">Warm, supportive practice culture with like-minded professionals.</p>
-          </div>
+        <h2 className="text-3xl font-semibold text-slate-900 mb-4 text-center">Modern Kitchen & Break Facilities</h2>
+        <p className="text-slate-700 text-center mb-8 max-w-2xl mx-auto">
+          Enjoy comfortable break areas with modern amenities. Our bright, welcoming kitchen space is perfect for taking time between sessions.
+        </p>
+        <div className="relative rounded-lg overflow-hidden shadow-lg border border-emerald-200 h-96 md:h-[500px]">
+          <Image
+            src="/kitchen-area.jpg"
+            alt="Modern, bright kitchen area with vaulted ceilings and natural light"
+            fill
+            className="object-cover"
+          />
         </div>
       </section>
 
