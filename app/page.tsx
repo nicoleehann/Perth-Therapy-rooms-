@@ -46,7 +46,7 @@ export default function Home() {
       </section>
 
       {/* Rental Options */}
-      <section className="bg-white py-12 border-y border-emerald-100">
+      <section className="bg-white py-12 border-t border-emerald-100">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-semibold text-slate-900 mb-8 text-center">Flexible Rental Options</h2>
           <div className="grid md:grid-cols-3 gap-6">
@@ -91,6 +91,23 @@ export default function Home() {
             </p>
           </div>
         </div>
+      </section>
+
+      {/* Space Gallery */}
+      <section className="max-w-6xl mx-auto px-4 py-12 sm:px-6 lg:px-8">
+        <h2 className="text-3xl font-semibold text-slate-900 mb-8 text-center">Our Welcoming Practice</h2>
+        <div className="relative rounded-lg overflow-hidden shadow-lg border border-emerald-200 h-96 md:h-[500px]">
+          <Image
+            src="/reception-area.jpg"
+            alt="Bright, welcoming reception area at Perth EMDR Therapy with sage green accents and vaulted ceiling"
+            fill
+            className="object-cover"
+            priority
+          />
+        </div>
+        <p className="text-slate-700 mt-6 text-center text-lg">
+          A bright, calm reception area designed to support both clinicians and clients. Our practice features professional amenities in a warm, therapeutic environment.
+        </p>
       </section>
 
       {/* Facilities */}
