@@ -1,5 +1,6 @@
 'use client'
 
+import Image from 'next/image'
 import { Mail, Phone, MapPin, Clock, DoorOpen, Waves } from 'lucide-react'
 
 export default function Home() {
@@ -32,12 +33,14 @@ export default function Home() {
               </div>
             </div>
           </div>
-          <div className="bg-emerald-100 rounded-lg p-8 shadow-md border border-emerald-200">
-            <Waves className="w-16 h-16 text-emerald-600 mb-4" />
-            <h3 className="text-xl font-semibold text-emerald-900 mb-3">Our Commitment</h3>
-            <p className="text-emerald-800">
-              To maintain our culture and support psychological safety, all clinicians must be trauma-informed in their approach. We welcome like-minded practitioners seeking a warm and collaborative environment.
-            </p>
+          <div className="relative rounded-lg overflow-hidden shadow-lg border border-emerald-200 h-96">
+            <Image
+              src="/therapy-room.jpg"
+              alt="Calm, welcoming therapy room with sage green accents"
+              fill
+              className="object-cover"
+              priority
+            />
           </div>
         </div>
       </section>
@@ -73,6 +76,19 @@ export default function Home() {
                 Room rental combined with marketing and referral support to grow your practice.
               </p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Commitment */}
+      <section className="bg-emerald-50 border-y border-emerald-100 py-12">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="bg-white rounded-lg p-8 shadow-md border border-emerald-200">
+            <Waves className="w-12 h-12 text-emerald-600 mb-4" />
+            <h3 className="text-2xl font-semibold text-emerald-900 mb-3">Our Commitment</h3>
+            <p className="text-emerald-800 text-lg">
+              To maintain our culture and support psychological safety, all clinicians must be trauma-informed in their approach. We welcome like-minded practitioners seeking a warm and collaborative environment.
+            </p>
           </div>
         </div>
       </section>
